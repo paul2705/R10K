@@ -1,0 +1,11 @@
+
+Final memory state and exit status:
+
+@@@ Unified Memory contents hex on left, decimal on right: 
+@@@
+@@@ mem[    0] = 0033009300100313 : 14355855173485331
+@@@ mem[    8] = 1050007300308113 : 1175439996668117267
+@@@
+@@@
+@@@ System halted on WFI instruction
+@@@

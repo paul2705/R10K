@@ -1,0 +1,42 @@
+test/cpu_test.sv:214 NO "Unsupported function call"  (230)
+test/cpu_test.sv:214 NO "Unsupported function call"  (231)
+test/cpu_test.sv:214 NO "Unsupported function call"  (232)
+test/cpu_test.sv:214 NO "Unsupported function call"  (233)
+test/cpu_test.sv:214 NO "Unsupported function call"  (234)
+test/cpu_test.sv:214 NO "Unsupported function call"  (235)
+test/cpu_test.sv:214 NO "Unsupported function call"  (236)
+test/cpu_test.sv:214 NO "Unsupported function call"  (238)
+test/cpu_test.sv:214 NO "Unsupported function call"  (239)
+test/cpu_test.sv:214 NO "Unsupported function call"  (241)
+test/cpu_test.sv:214 NO "Unsupported function call"  (246)
+verilog/mult.sv:117 YES:SyncFF
+verilog/mult.sv:125 YES:SyncFF
+verilog/rob.sv:251 YES:SyncFF
+verilog/free_list.sv:135 YES:SyncFF
+verilog/map_table.sv:188 YES:SyncFF
+verilog/branch_predictor.sv:180 YES:SyncFF
+verilog/LSQ.sv:192 YES:SyncFF
+verilog/LSQ.sv:685 YES:SyncFF
+test/mem.sv:50 YES:SyncFF
+verilog/cpu.sv:262 YES:SyncFF
+verilog/cpu.sv:383 YES:SyncFF
+verilog/cpu.sv:532 YES:SyncFF
+verilog/stage_fetch.sv:197 YES:SyncFF
+verilog/stage_fetch.sv:129 YES:SyncFF
+verilog/stage_fetch.sv:129 YES:SyncFF
+verilog/icache.sv:223 YES:SyncFF
+verilog/memDP.sv:68 YES:SyncFF
+verilog/memDP.sv:68 YES:SyncFF
+verilog/rs.sv:314 YES:SyncFF
+verilog/FU.sv:315 YES:SyncFF
+verilog/memDP.sv:68 YES:SyncFF
+==================================================
+Unified Inference Statistics
+Number of always_ff:                   20
+Number of always_latch:                0
+Number of always @*:                   0
+Number of always_comb :                62
+Number of always :                     3
+Number of flip-flop candidates:        22
+Number of synchronous flops inferred:  21
+Number of Asynchronous flops inferred: 0

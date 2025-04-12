@@ -1,0 +1,4 @@
+Register writeback output (hexadecimal)
+PC 0000:addi    | r06=1       
+PC 0004:addi    | r01=4       
+PC 0008:wfi     | ---
