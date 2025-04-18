@@ -1,0 +1,165 @@
+test/cpu_test.sv:214 NO "a non-instrumentable statement" (220)
+test/cpu_test.sv:284 NO "a non-pure function call: decode_inst__IMP_DPI_WR_" (294)
+test/cpu_test.sv:309 NO "a non-pure function call: decode_inst__IMP_DPI_WR_" (294)
+test/cpu_test.sv:312 NO "a non-pure function call: decode_inst__IMP_DPI_WR_" (294)
+test/cpu_test.sv:347 YES
+test/cpu_test.sv:358 YES
+verilog/mult.sv:66 YES
+verilog/mult.sv:70 YES
+verilog/mult.sv:112 YES
+verilog/mult.sv:117 YES
+verilog/mult.sv:125 YES
+verilog/rob.sv:95 NO "a disabled 'break', 'continue', or 'return' statement" (102)
+verilog/rob.sv:108 NO "a disabled 'break', 'continue', or 'return' statement" (102)
+verilog/rob.sv:144 YES
+verilog/rob.sv:158 NO "a disabled 'break', 'continue', or 'return' statement" (171)
+verilog/rob.sv:182 NO "a disabled 'break', 'continue', or 'return' statement" (189)
+verilog/rob.sv:188 NO "a disabled 'break', 'continue', or 'return' statement" (189)
+verilog/rob.sv:196 YES
+verilog/rob.sv:212 YES
+verilog/rob.sv:221 YES
+verilog/rob.sv:257 YES
+verilog/free_list.sv:39 YES
+verilog/free_list.sv:66 YES
+verilog/free_list.sv:70 NO "a disabled 'break', 'continue', or 'return' statement" (71)
+verilog/free_list.sv:83 YES
+verilog/free_list.sv:89 YES
+verilog/free_list.sv:107 YES
+verilog/free_list.sv:116 YES
+verilog/free_list.sv:122 YES
+verilog/free_list.sv:128 NO "a disabled 'break', 'continue', or 'return' statement" (129)
+verilog/free_list.sv:135 YES
+verilog/map_table.sv:109 YES
+verilog/map_table.sv:120 NO "an unsupported function call: $$memcpy_slice" (148)
+verilog/map_table.sv:127 YES
+verilog/map_table.sv:132 YES
+verilog/map_table.sv:162 NO "an unsupported function call: $$memcpy_slice" (167)
+verilog/map_table.sv:174 YES
+verilog/map_table.sv:179 YES
+verilog/map_table.sv:188 YES
+verilog/FU.sv:27 YES
+verilog/FU.sv:56 YES
+verilog/FU.sv:84 YES
+verilog/FU.sv:88 YES
+verilog/decoder.sv:43 YES
+verilog/branch_predictor.sv:67 NO "an unsupported function call: $$memcpy_slice" (102)
+verilog/branch_predictor.sv:69 YES
+verilog/branch_predictor.sv:114 NO "an unsupported function call: $$memcpy_slice" (102)
+verilog/branch_predictor.sv:128 NO "an unsupported function call: $$memcpy_slice" (130)
+verilog/branch_predictor.sv:140 YES
+verilog/branch_predictor.sv:149 YES
+verilog/branch_predictor.sv:154 YES
+verilog/branch_predictor.sv:180 YES
+verilog/LSQ.sv:107 NO "a disabled 'break', 'continue', or 'return' statement" (119)
+verilog/LSQ.sv:110 YES
+verilog/LSQ.sv:129 NO "a disabled 'break', 'continue', or 'return' statement" (143)
+verilog/LSQ.sv:132 YES
+verilog/LSQ.sv:152 NO "a disabled 'break', 'continue', or 'return' statement" (161)
+verilog/LSQ.sv:155 YES
+verilog/LSQ.sv:160 NO "a disabled 'break', 'continue', or 'return' statement" (161)
+verilog/LSQ.sv:168 YES
+verilog/LSQ.sv:180 YES
+verilog/LSQ.sv:190 NO "a disabled 'break', 'continue', or 'return' statement" (194)
+verilog/LSQ.sv:196 YES
+verilog/LSQ.sv:203 NO "a disabled 'break', 'continue', or 'return' statement" (210)
+verilog/LSQ.sv:213 NO "a disabled 'break', 'continue', or 'return' statement" (210)
+verilog/LSQ.sv:222 NO "a disabled 'break', 'continue', or 'return' statement" (210)
+verilog/LSQ.sv:226 NO "a disabled 'break', 'continue', or 'return' statement" (210)
+verilog/LSQ.sv:240 YES
+verilog/LSQ.sv:334 YES
+verilog/LSQ.sv:342 YES
+verilog/LSQ.sv:390 NO "a disabled 'break', 'continue', or 'return' statement" (400)
+verilog/LSQ.sv:403 NO "a disabled 'break', 'continue', or 'return' statement" (400)
+verilog/LSQ.sv:418 NO "a disabled 'break', 'continue', or 'return' statement" (400)
+verilog/LSQ.sv:427 NO "a disabled 'break', 'continue', or 'return' statement" (400)
+verilog/LSQ.sv:431 NO "a disabled 'break', 'continue', or 'return' statement" (400)
+verilog/LSQ.sv:440 NO "a disabled 'break', 'continue', or 'return' statement" (493)
+verilog/LSQ.sv:452 NO "a disabled 'break', 'continue', or 'return' statement" (493)
+verilog/LSQ.sv:462 YES
+verilog/LSQ.sv:487 NO "a disabled 'break', 'continue', or 'return' statement" (493)
+verilog/LSQ.sv:492 NO "a disabled 'break', 'continue', or 'return' statement" (493)
+verilog/LSQ.sv:514 YES
+verilog/LSQ.sv:522 YES
+verilog/LSQ.sv:560 YES
+verilog/LSQ.sv:576 YES
+verilog/LSQ.sv:580 YES
+verilog/LSQ.sv:587 NO "a disabled 'break', 'continue', or 'return' statement" (588)
+verilog/LSQ.sv:590 YES
+verilog/LSQ.sv:609 YES
+verilog/LSQ.sv:624 NO "a disabled 'break', 'continue', or 'return' statement" (632)
+verilog/LSQ.sv:639 YES
+verilog/LSQ.sv:648 YES
+verilog/LSQ.sv:733 YES
+verilog/LSQ.sv:780 YES
+verilog/LSQ.sv:806 YES
+verilog/LSQ.sv:817 YES
+verilog/LSQ.sv:843 YES
+test/mem.sv:50 YES
+verilog/cpu.sv:196 YES
+verilog/cpu.sv:243 YES
+verilog/cpu.sv:265 YES
+verilog/cpu.sv:291 YES
+verilog/cpu.sv:300 YES
+verilog/cpu.sv:315 YES
+verilog/cpu.sv:364 YES
+verilog/cpu.sv:368 YES
+verilog/cpu.sv:373 NO "a disabled 'break', 'continue', or 'return' statement" (378)
+verilog/cpu.sv:386 YES
+verilog/cpu.sv:412 NO "a disabled 'break', 'continue', or 'return' statement" (415)
+verilog/cpu.sv:484 YES
+verilog/cpu.sv:518 NO "a disabled 'break', 'continue', or 'return' statement" (523)
+verilog/cpu.sv:535 YES
+verilog/stage_fetch.sv:103 YES
+verilog/stage_fetch.sv:129 YES
+verilog/stage_fetch.sv:157 NO "a disabled 'break', 'continue', or 'return' statement" (158)
+verilog/stage_fetch.sv:171 NO "a disabled 'break', 'continue', or 'return' statement" (177)
+verilog/stage_fetch.sv:174 NO "a disabled 'break', 'continue', or 'return' statement" (177)
+verilog/stage_fetch.sv:190 YES
+verilog/stage_fetch.sv:200 YES
+verilog/icache.sv:168 YES
+verilog/icache.sv:176 YES
+verilog/icache.sv:186 NO "a disabled 'break', 'continue', or 'return' statement" (205)
+verilog/icache.sv:193 YES
+verilog/icache.sv:208 NO "a disabled 'break', 'continue', or 'return' statement" (205)
+verilog/icache.sv:223 YES
+verilog/memDP.sv:48 YES
+verilog/memDP.sv:68 YES
+verilog/rs.sv:109 YES
+verilog/rs.sv:138 YES
+verilog/rs.sv:172 YES
+verilog/rs.sv:180 NO "a disabled 'break', 'continue', or 'return' statement" (215)
+verilog/rs.sv:187 NO "a disabled 'break', 'continue', or 'return' statement" (215)
+verilog/rs.sv:194 YES
+verilog/rs.sv:214 NO "a disabled 'break', 'continue', or 'return' statement" (215)
+verilog/rs.sv:251 YES
+verilog/rs.sv:261 YES
+verilog/rs.sv:277 NO "a disabled 'break', 'continue', or 'return' statement" (278)
+verilog/rs.sv:280 YES
+verilog/rs.sv:326 NO "a disabled 'break', 'continue', or 'return' statement" (332)
+verilog/rs.sv:331 NO "a disabled 'break', 'continue', or 'return' statement" (332)
+verilog/rs.sv:339 NO "a disabled 'break', 'continue', or 'return' statement" (370)
+verilog/rs.sv:364 YES
+verilog/rs.sv:378 YES
+verilog/rs.sv:409 YES
+verilog/regfile.sv:45 YES
+verilog/regfile.sv:48 YES
+verilog/regfile.sv:51 YES
+verilog/regfile.sv:83 YES
+verilog/regfile.sv:88 YES
+verilog/FU.sv:221 NO "a disabled 'break', 'continue', or 'return' statement" (223)
+verilog/FU.sv:232 NO "a disabled 'break', 'continue', or 'return' statement" (241)
+verilog/FU.sv:248 NO "a disabled 'break', 'continue', or 'return' statement" (257)
+verilog/FU.sv:265 NO "a disabled 'break', 'continue', or 'return' statement" (270)
+verilog/FU.sv:277 NO "a disabled 'break', 'continue', or 'return' statement" (286)
+verilog/FU.sv:294 YES
+verilog/FU.sv:302 YES
+verilog/FU.sv:320 YES
+verilog/FU.sv:367 YES
+verilog/FU.sv:378 YES
+verilog/memDP.sv:48 YES
+verilog/memDP.sv:68 YES
+==================================================
+X P R O P   S T A T I S T I C S
+instrumentable assignments:    2836
+instrumented assignments:      2666
+instrumentation success rate:  94%

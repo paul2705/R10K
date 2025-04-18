@@ -1,0 +1,258 @@
+Comparing ground truth outputs from original processor
+Running btest1
+make: 'btest1.out' is up to date.
+Comparing writeback output for btest1
+Comparing memory output for btest1
+@@@ Passed
+@@@  805 cycles / 231 instrs = 3.484848 CPI
+=====================================
+Running btest2
+make: 'btest2.out' is up to date.
+Comparing writeback output for btest2
+Comparing memory output for btest2
+@@@ Passed
+@@@  1557 cycles / 457 instrs = 3.407002 CPI
+=====================================
+Running copy_long
+make: 'copy_long.out' is up to date.
+Comparing writeback output for copy_long
+Comparing memory output for copy_long
+@@@ Passed
+@@@  474 cycles / 592 instrs = 0.800676 CPI
+=====================================
+Running copy
+make: 'copy.out' is up to date.
+Comparing writeback output for copy
+Comparing memory output for copy
+@@@ Passed
+@@@  306 cycles / 132 instrs = 2.318182 CPI
+=====================================
+Running evens_long
+make: 'evens_long.out' is up to date.
+Comparing writeback output for evens_long
+Comparing memory output for evens_long
+@@@ Passed
+@@@  241 cycles / 336 instrs = 0.717262 CPI
+=====================================
+Running evens
+make: 'evens.out' is up to date.
+Comparing writeback output for evens
+Comparing memory output for evens
+@@@ Passed
+@@@  108 cycles / 99 instrs = 1.090909 CPI
+=====================================
+Running fib_long
+make: 'fib_long.out' is up to date.
+Comparing writeback output for fib_long
+Comparing memory output for fib_long
+@@@ Passed
+@@@  434 cycles / 638 instrs = 0.680251 CPI
+=====================================
+Running fib_rec
+make: 'fib_rec.out' is up to date.
+Comparing writeback output for fib_rec
+Comparing memory output for fib_rec
+@@@ Passed
+@@@  16401 cycles / 11958 instrs = 1.371550 CPI
+=====================================
+Running fib
+make: 'fib.out' is up to date.
+Comparing writeback output for fib
+Comparing memory output for fib
+@@@ Passed
+@@@  162 cycles / 150 instrs = 1.080000 CPI
+=====================================
+Running haha
+make: 'haha.out' is up to date.
+Comparing writeback output for haha
+Comparing memory output for haha
+@@@ Passed
+@@@  32 cycles / 18 instrs = 1.777778 CPI
+=====================================
+Running halt
+make: 'halt.out' is up to date.
+Comparing writeback output for halt
+Comparing memory output for halt
+@@@ Passed
+@@@  13 cycles / 1 instrs = 13.000000 CPI
+=====================================
+Running hw4
+make: 'hw4.out' is up to date.
+Comparing writeback output for hw4
+Comparing memory output for hw4
+Failed
+
+1,28d0
+< @@@ Unified Memory contents hex on left, decimal on right: 
+< @@@
+< @@@ mem[    0] = 000011
+=====================================
+Running insertion
+make: 'insertion.out' is up to date.
+Comparing writeback output for insertion
+Comparing memory output for insertion
+@@@ Passed
+@@@  604 cycles / 599 instrs = 1.008347 CPI
+=====================================
+Running mult_no_lsq
+make: 'mult_no_lsq.out' is up to date.
+Comparing writeback output for mult_no_lsq
+Comparing memory output for mult_no_lsq
+@@@ Passed
+@@@  250 cycles / 283 instrs = 0.883392 CPI
+=====================================
+Running mult_orig
+make: 'mult_orig.out' is up to date.
+Comparing writeback output for mult_orig
+Comparing memory output for mult_orig
+Failed
+
+1,86d0
+< @@@ Unified Memory contents hex on left, decimal on right: 
+< @@@
+< @@@ mem[    0] = 014001
+=====================================
+Running no_hazard
+make: 'no_hazard.out' is up to date.
+Comparing writeback output for no_hazard
+Comparing memory output for no_hazard
+@@@ Passed
+@@@  27 cycles / 14 instrs = 1.928571 CPI
+=====================================
+Running parallel
+make: 'parallel.out' is up to date.
+Comparing writeback output for parallel
+Comparing memory output for parallel
+@@@ Passed
+@@@  206 cycles / 200 instrs = 1.030000 CPI
+=====================================
+Running sampler
+make: 'sampler.out' is up to date.
+Comparing writeback output for sampler
+Comparing memory output for sampler
+@@@ Passed
+@@@  204 cycles / 110 instrs = 1.854545 CPI
+=====================================
+Running saxpy
+make: 'saxpy.out' is up to date.
+Comparing writeback output for saxpy
+Comparing memory output for saxpy
+@@@ Passed
+@@@  283 cycles / 187 instrs = 1.513369 CPI
+=====================================
+Running test4
+make: 'test4.out' is up to date.
+Comparing writeback output for test4
+Comparing memory output for test4
+Failed
+
+1,18d0
+< @@@ Unified Memory contents hex on left, decimal on right: 
+< @@@
+< @@@ mem[    0] = 003000
+=====================================
+Running alexnet
+make: 'alexnet.out' is up to date.
+Comparing writeback output for alexnet
+Comparing memory output for alexnet
+@@@ Passed
+@@@  274356 cycles / 209069 instrs = 1.312275 CPI
+=====================================
+Running backtrack
+make: 'backtrack.out' is up to date.
+Comparing writeback output for backtrack
+Comparing memory output for backtrack
+@@@ Passed
+@@@  14275 cycles / 7202 instrs = 1.982088 CPI
+=====================================
+Running basic_malloc
+make: 'basic_malloc.out' is up to date.
+Comparing writeback output for basic_malloc
+Comparing memory output for basic_malloc
+@@@ Passed
+@@@  1838 cycles / 944 instrs = 1.947034 CPI
+=====================================
+Running bfs
+make: 'bfs.out' is up to date.
+Comparing writeback output for bfs
+Comparing memory output for bfs
+@@@ Passed
+@@@  5581 cycles / 3484 instrs = 1.601894 CPI
+=====================================
+Running dft
+make: 'dft.out' is up to date.
+Comparing writeback output for dft
+Comparing memory output for dft
+@@@ Passed
+@@@  78709 cycles / 58015 instrs = 1.356701 CPI
+=====================================
+Running fc_forward
+make: 'fc_forward.out' is up to date.
+Comparing writeback output for fc_forward
+Comparing memory output for fc_forward
+@@@ Passed
+@@@  976 cycles / 666 instrs = 1.465465 CPI
+=====================================
+Running graph
+make: 'graph.out' is up to date.
+Comparing writeback output for graph
+Comparing memory output for graph
+@@@ Passed
+@@@  19765 cycles / 11126 instrs = 1.776470 CPI
+=====================================
+Running insertionsort
+make: 'insertionsort.out' is up to date.
+Comparing writeback output for insertionsort
+Comparing memory output for insertionsort
+@@@ Passed
+@@@  102657 cycles / 74611 instrs = 1.375896 CPI
+=====================================
+Running matrix_mult_rec
+make: 'matrix_mult_rec.out' is up to date.
+Comparing writeback output for matrix_mult_rec
+Comparing memory output for matrix_mult_rec
+@@@ Passed
+@@@  64400 cycles / 21677 instrs = 2.970891 CPI
+=====================================
+Running mergesort
+make: 'mergesort.out' is up to date.
+Comparing writeback output for mergesort
+Comparing memory output for mergesort
+@@@ Passed
+@@@  14287 cycles / 9475 instrs = 1.507863 CPI
+=====================================
+Running omegalul
+make: 'omegalul.out' is up to date.
+Comparing writeback output for omegalul
+Comparing memory output for omegalul
+@@@ Passed
+@@@  112 cycles / 74 instrs = 1.513514 CPI
+=====================================
+Running outer_product
+make: 'outer_product.out' is up to date.
+Comparing writeback output for outer_product
+Comparing memory output for outer_product
+@@@ Passed
+@@@  475526 cycles / 391760 instrs = 1.213820 CPI
+=====================================
+Running priority_queue
+make: 'priority_queue.out' is up to date.
+Comparing writeback output for priority_queue
+Comparing memory output for priority_queue
+@@@ Passed
+@@@  2855 cycles / 1455 instrs = 1.962199 CPI
+=====================================
+Running quicksort
+make: 'quicksort.out' is up to date.
+Comparing writeback output for quicksort
+Comparing memory output for quicksort
+@@@ Passed
+@@@  42071 cycles / 27035 instrs = 1.556168 CPI
+=====================================
+Running sort_search
+make: 'sort_search.out' is up to date.
+Comparing writeback output for sort_search
+Comparing memory output for sort_search
+@@@ Passed
+@@@  200441 cycles / 113558 instrs = 1.765098 CPI
+=====================================

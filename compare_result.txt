@@ -1,0 +1,266 @@
+Comparing ground truth outputs to new processor
+Running btest1
+make: 'btest1.out' is up to date.
+Comparing writeback output for btest1
+[32mWb output for btest1 matches[0m
+Comparing memory output for btest1
+[32mOut for btest1 matches[0m
+Printing Final Result
+[32mbtest1 test: Passed[0m
+Running btest2
+make: 'btest2.out' is up to date.
+Comparing writeback output for btest2
+[32mWb output for btest2 matches[0m
+Comparing memory output for btest2
+[32mOut for btest2 matches[0m
+Printing Final Result
+[32mbtest2 test: Passed[0m
+Running copy_long
+make: 'copy_long.out' is up to date.
+Comparing writeback output for copy_long
+[32mWb output for copy_long matches[0m
+Comparing memory output for copy_long
+[32mOut for copy_long matches[0m
+Printing Final Result
+[32mcopy_long test: Passed[0m
+Running copy
+make: 'copy.out' is up to date.
+Comparing writeback output for copy
+[32mWb output for copy matches[0m
+Comparing memory output for copy
+[32mOut for copy matches[0m
+Printing Final Result
+[32mcopy test: Passed[0m
+Running evens_long
+make: 'evens_long.out' is up to date.
+Comparing writeback output for evens_long
+[32mWb output for evens_long matches[0m
+Comparing memory output for evens_long
+[32mOut for evens_long matches[0m
+Printing Final Result
+[32mevens_long test: Passed[0m
+Running evens
+make: 'evens.out' is up to date.
+Comparing writeback output for evens
+[32mWb output for evens matches[0m
+Comparing memory output for evens
+[32mOut for evens matches[0m
+Printing Final Result
+[32mevens test: Passed[0m
+Running fib_long
+make: 'fib_long.out' is up to date.
+Comparing writeback output for fib_long
+[32mWb output for fib_long matches[0m
+Comparing memory output for fib_long
+[32mOut for fib_long matches[0m
+Printing Final Result
+[32mfib_long test: Passed[0m
+Running fib_rec
+make: 'fib_rec.out' is up to date.
+Comparing writeback output for fib_rec
+[32mWb output for fib_rec matches[0m
+Comparing memory output for fib_rec
+[32mOut for fib_rec matches[0m
+Printing Final Result
+[32mfib_rec test: Passed[0m
+Running fib
+make: 'fib.out' is up to date.
+Comparing writeback output for fib
+[32mWb output for fib matches[0m
+Comparing memory output for fib
+[32mOut for fib matches[0m
+Printing Final Result
+[32mfib test: Passed[0m
+Running haha
+make: 'haha.out' is up to date.
+Comparing writeback output for haha
+[32mWb output for haha matches[0m
+Comparing memory output for haha
+[32mOut for haha matches[0m
+Printing Final Result
+[32mhaha test: Passed[0m
+Running halt
+make: 'halt.out' is up to date.
+Comparing writeback output for halt
+[32mWb output for halt matches[0m
+Comparing memory output for halt
+[32mOut for halt matches[0m
+Printing Final Result
+[32mhalt test: Passed[0m
+Running insertion
+make: 'insertion.out' is up to date.
+Comparing writeback output for insertion
+[32mWb output for insertion matches[0m
+Comparing memory output for insertion
+[32mOut for insertion matches[0m
+Printing Final Result
+[32minsertion test: Passed[0m
+Running mult_no_lsq
+make: 'mult_no_lsq.out' is up to date.
+Comparing writeback output for mult_no_lsq
+[32mWb output for mult_no_lsq matches[0m
+Comparing memory output for mult_no_lsq
+[32mOut for mult_no_lsq matches[0m
+Printing Final Result
+[32mmult_no_lsq test: Passed[0m
+Running mult_orig
+make: 'mult_orig.out' is up to date.
+Comparing writeback output for mult_orig
+[32mWb output for mult_orig matches[0m
+Comparing memory output for mult_orig
+[32mOut for mult_orig matches[0m
+Printing Final Result
+[32mmult_orig test: Passed[0m
+Running no_hazard
+make: 'no_hazard.out' is up to date.
+Comparing writeback output for no_hazard
+[32mWb output for no_hazard matches[0m
+Comparing memory output for no_hazard
+[32mOut for no_hazard matches[0m
+Printing Final Result
+[32mno_hazard test: Passed[0m
+Running parallel
+make: 'parallel.out' is up to date.
+Comparing writeback output for parallel
+[32mWb output for parallel matches[0m
+Comparing memory output for parallel
+[32mOut for parallel matches[0m
+Printing Final Result
+[32mparallel test: Passed[0m
+Running sampler
+make: 'sampler.out' is up to date.
+Comparing writeback output for sampler
+[32mWb output for sampler matches[0m
+Comparing memory output for sampler
+[32mOut for sampler matches[0m
+Printing Final Result
+[32msampler test: Passed[0m
+Running saxpy
+make: 'saxpy.out' is up to date.
+Comparing writeback output for saxpy
+[32mWb output for saxpy matches[0m
+Comparing memory output for saxpy
+[32mOut for saxpy matches[0m
+Printing Final Result
+[32msaxpy test: Passed[0m
+Running alexnet
+make: 'alexnet.out' is up to date.
+Comparing writeback output for alexnet
+[32mWb output for alexnet matches[0m
+Comparing memory output for alexnet
+[32mOut for alexnet matches[0m
+Printing Final Result
+[32malexnet test: Passed[0m
+Running backtrack
+make: 'backtrack.out' is up to date.
+Comparing writeback output for backtrack
+[32mWb output for backtrack matches[0m
+Comparing memory output for backtrack
+[32mOut for backtrack matches[0m
+Printing Final Result
+[32mbacktrack test: Passed[0m
+Running basic_malloc
+make: 'basic_malloc.out' is up to date.
+Comparing writeback output for basic_malloc
+[32mWb output for basic_malloc matches[0m
+Comparing memory output for basic_malloc
+[32mOut for basic_malloc matches[0m
+Printing Final Result
+[32mbasic_malloc test: Passed[0m
+Running bfs
+make: 'bfs.out' is up to date.
+Comparing writeback output for bfs
+[32mWb output for bfs matches[0m
+Comparing memory output for bfs
+[32mOut for bfs matches[0m
+Printing Final Result
+[32mbfs test: Passed[0m
+Running dft
+make: 'dft.out' is up to date.
+Comparing writeback output for dft
+[32mWb output for dft matches[0m
+Comparing memory output for dft
+[32mOut for dft matches[0m
+Printing Final Result
+[32mdft test: Passed[0m
+Running fc_forward
+make: 'fc_forward.out' is up to date.
+Comparing writeback output for fc_forward
+[32mWb output for fc_forward matches[0m
+Comparing memory output for fc_forward
+[32mOut for fc_forward matches[0m
+Printing Final Result
+[32mfc_forward test: Passed[0m
+Running graph
+make: 'graph.out' is up to date.
+Comparing writeback output for graph
+[32mWb output for graph matches[0m
+Comparing memory output for graph
+[32mOut for graph matches[0m
+Printing Final Result
+[32mgraph test: Passed[0m
+Running insertionsort
+make: 'insertionsort.out' is up to date.
+Comparing writeback output for insertionsort
+[32mWb output for insertionsort matches[0m
+Comparing memory output for insertionsort
+[32mOut for insertionsort matches[0m
+Printing Final Result
+[32minsertionsort test: Passed[0m
+Running matrix_mult_rec
+make: 'matrix_mult_rec.out' is up to date.
+Comparing writeback output for matrix_mult_rec
+[32mWb output for matrix_mult_rec matches[0m
+Comparing memory output for matrix_mult_rec
+[32mOut for matrix_mult_rec matches[0m
+Printing Final Result
+[32mmatrix_mult_rec test: Passed[0m
+Running mergesort
+make: 'mergesort.out' is up to date.
+Comparing writeback output for mergesort
+[32mWb output for mergesort matches[0m
+Comparing memory output for mergesort
+[32mOut for mergesort matches[0m
+Printing Final Result
+[32mmergesort test: Passed[0m
+Running omegalul
+make: 'omegalul.out' is up to date.
+Comparing writeback output for omegalul
+[32mWb output for omegalul matches[0m
+Comparing memory output for omegalul
+[32mOut for omegalul matches[0m
+Printing Final Result
+[32momegalul test: Passed[0m
+Running outer_product
+make: 'outer_product.out' is up to date.
+Comparing writeback output for outer_product
+[32mWb output for outer_product matches[0m
+Comparing memory output for outer_product
+[32mOut for outer_product matches[0m
+Printing Final Result
+[32mouter_product test: Passed[0m
+Running priority_queue
+make: 'priority_queue.out' is up to date.
+Comparing writeback output for priority_queue
+[32mWb output for priority_queue matches[0m
+Comparing memory output for priority_queue
+[32mOut for priority_queue matches[0m
+Printing Final Result
+[32mpriority_queue test: Passed[0m
+Running quicksort
+make: 'quicksort.out' is up to date.
+Comparing writeback output for quicksort
+[32mWb output for quicksort matches[0m
+Comparing memory output for quicksort
+[32mOut for quicksort matches[0m
+Printing Final Result
+[32mquicksort test: Passed[0m
+Running sort_search
+make: 'sort_search.out' is up to date.
+Comparing writeback output for sort_search
+[32mWb output for sort_search matches[0m
+Comparing memory output for sort_search
+[32mOut for sort_search matches[0m
+Printing Final Result
+[32msort_search test: Passed[0m
+[32mPass All Tests[0m

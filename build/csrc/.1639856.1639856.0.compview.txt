@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1743257720.728803828, "rt":29.73, "ut":26.62, "st":1.02}}
+{"vcselab":{"timestamp_begin":1743257750.523213756, "rt":1.07, "ut":0.31, "st":0.16}}
+{"link":{"timestamp_begin":1743257751.656775618, "rt":1.30, "ut":0.21, "st":0.30}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1743257719.896989962}
+{"VCS_COMP_START_TIME": 1743257719.896989962}
+{"VCS_COMP_END_TIME": 1743257753.539741800}
+{"VCS_USER_OPTIONS": "-sverilog -xprop=tmerge +vc -Mupdate -Mdir=build/csrc -line -full64 -kdb -lca -nc -debug_access+all+reverse +warn=noTFIPC +warn=noDEBUG_DEP +warn=noENUMASSIGN +warn=noLCA_FEATURES_ENABLED +define+CLOCK_PERIOD=10.0 +incdir+verilog/ test/cpu_test.sv verilog/cpu.sv verilog/regfile.sv verilog/icache.sv verilog/memDP.sv verilog/mult.sv verilog/rob.sv verilog/rs.sv verilog/free_list.sv verilog/map_table.sv verilog/FU.sv verilog/RF.sv verilog/stage_fetch.sv verilog/decoder.sv verilog/stage_mem.sv verilog/psel_gen.sv verilog/rotator.sv verilog/branch_predictor.sv test/pipeline_print.c test/decode_inst.c test/mem.sv -o build/cpu.simv"}
+{"vcs1": {"peak_mem": 1355048}}
+{"vcselab": {"peak_mem": 260732}}

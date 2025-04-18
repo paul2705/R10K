@@ -1,0 +1,45 @@
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2-1_Full64; Runtime version V-2023.12-SP2-1_Full64;  Apr 18 17:47 2025
+
+---- Starting CPU Testbench ----
+
+Using memory file  : programs/mem/sort_search.mem
+Using output files : output/sort_search.{out, cpi, wb, ppln}
+
+                 0 : Asserting Reset
+               225 : Loading Unified Memory
+               535 : Deasserting Reset
+               535 : Running Processor
+           1500470 :      10000 cycles
+           3000470 :      20000 cycles
+           4500470 :      30000 cycles
+           6000470 :      40000 cycles
+           7500470 :      50000 cycles
+           9000470 :      60000 cycles
+          10500470 :      70000 cycles
+          12000470 :      80000 cycles
+          13500470 :      90000 cycles
+          15000470 :     100000 cycles
+          16500470 :     110000 cycles
+          18000470 :     120000 cycles
+          19500470 :     130000 cycles
+          21000470 :     140000 cycles
+          22500470 :     150000 cycles
+          24000470 :     160000 cycles
+          25500470 :     170000 cycles
+          27000470 :     180000 cycles
+          28500470 :     190000 cycles
+          30000470 :     200000 cycles
+          30066620 : Processor Finished
+
+---- Finished CPU Testbench ----
+
+$finish called from file "test/cpu_test.sv", line 266.
+$finish at simulation time             30067620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3006762000 ps
+CPU Time:     33.180 seconds;       Data structure size:   0.3Mb
+Fri Apr 18 17:47:57 2025

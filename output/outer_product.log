@@ -1,0 +1,72 @@
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2-1_Full64; Runtime version V-2023.12-SP2-1_Full64;  Apr 18 17:45 2025
+
+---- Starting CPU Testbench ----
+
+Using memory file  : programs/mem/outer_product.mem
+Using output files : output/outer_product.{out, cpi, wb, ppln}
+
+                 0 : Asserting Reset
+               225 : Loading Unified Memory
+               535 : Deasserting Reset
+               535 : Running Processor
+           1500470 :      10000 cycles
+           3000470 :      20000 cycles
+           4500470 :      30000 cycles
+           6000470 :      40000 cycles
+           7500470 :      50000 cycles
+           9000470 :      60000 cycles
+          10500470 :      70000 cycles
+          12000470 :      80000 cycles
+          13500470 :      90000 cycles
+          15000470 :     100000 cycles
+          16500470 :     110000 cycles
+          18000470 :     120000 cycles
+          19500470 :     130000 cycles
+          21000470 :     140000 cycles
+          22500470 :     150000 cycles
+          24000470 :     160000 cycles
+          25500470 :     170000 cycles
+          27000470 :     180000 cycles
+          28500470 :     190000 cycles
+          30000470 :     200000 cycles
+          31500470 :     210000 cycles
+          33000470 :     220000 cycles
+          34500470 :     230000 cycles
+          36000470 :     240000 cycles
+          37500470 :     250000 cycles
+          39000470 :     260000 cycles
+          40500470 :     270000 cycles
+          42000470 :     280000 cycles
+          43500470 :     290000 cycles
+          45000470 :     300000 cycles
+          46500470 :     310000 cycles
+          48000470 :     320000 cycles
+          49500470 :     330000 cycles
+          51000470 :     340000 cycles
+          52500470 :     350000 cycles
+          54000470 :     360000 cycles
+          55500470 :     370000 cycles
+          57000470 :     380000 cycles
+          58500470 :     390000 cycles
+          60000470 :     400000 cycles
+          61500470 :     410000 cycles
+          63000470 :     420000 cycles
+          64500470 :     430000 cycles
+          66000470 :     440000 cycles
+          67500470 :     450000 cycles
+          69000470 :     460000 cycles
+          70500470 :     470000 cycles
+          71329370 : Processor Finished
+
+---- Finished CPU Testbench ----
+
+$finish called from file "test/cpu_test.sv", line 266.
+$finish at simulation time             71330370
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 7133037000 ps
+CPU Time:     84.010 seconds;       Data structure size:   0.3Mb
+Fri Apr 18 17:47:10 2025
